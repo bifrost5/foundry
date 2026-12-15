@@ -1,5 +1,9 @@
 # Foundry
 
+Keeps your software moving while you sleep. Foundry is a platform for multi-day agentic engineering: you give it goals and tasks, it runs AI agents in separate workspaces, checks every result against your tests, sends failures back to be fixed, and keeps going through crashes and restarts. Open source under the MIT license.
+
+[More at bifrost5.com](https://bifrost5.com/foundry/?utm_source=github&utm_medium=readme&utm_campaign=foundry)
+
 <div align="center">
 
 [![Status](https://img.shields.io/badge/Status-Beta-orange?style=for-the-badge)](https://github.com/bifrost5/foundry) 
